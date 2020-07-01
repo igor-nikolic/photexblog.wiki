@@ -28,10 +28,9 @@
 
 ## Guide to test
 1. Download\Clone project
-2. Change a connection string (located in _EFDataAccess/PhoTexBlogContext_) for your sql server 
-3. Run a migration (update-database in Visual Studio PMConsole)
-4. Start the API project (default URL: http://localhost:5000)
-5. Test the API using any HTTP Client (Swagger implemented and available on http://localhost:5000/swagger)
+2. Execute sql script in SQL Server to create PhoTexBlog database and insert test data
+3. Start the API project (default URL: http://localhost:5000)
+4. Test the API using any HTTP Client (Swagger implemented and available on http://localhost:5000/swagger)
 
 JWT Token lasts for 30 minutes. If you want to change the duration, change value in _Api/Core/JwtManager_
 
@@ -40,3 +39,5 @@ JWT Token lasts for 30 minutes. If you want to change the duration, change value
 **Email:** admin@gmail.com **Password:** Primer_123
 ##### User
 **Email:** user@gmail.com **Password:** Primer_123
+#### Other Users
+**Passwords: ** Test_123
